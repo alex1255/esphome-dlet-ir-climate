@@ -9,8 +9,9 @@ esp32:
 
 external_components:
   - source:
-      type: local
-      path: components
+      type: git
+      url: https://github.com/alex1255/esphome-dlet-ir-climate
+      ref: v0.1.0
 
 logger:
 

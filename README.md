@@ -43,8 +43,8 @@ After publishing this repository to GitHub, use:
 external_components:
   - source:
       type: git
-      url: https://github.com/YOUR_USER/esphome-dlet-ir-climate
-      ref: main
+      url: https://github.com/alex1255/esphome-dlet-ir-climate
+      ref: v0.1.0
 ```
 
 ## Example
